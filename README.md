@@ -21,7 +21,6 @@ paramspider (global command)
 
 Create targets.txt with one URL per line, e.g.:
 
-https://uat.compport.com
 https://example.com
 
 
